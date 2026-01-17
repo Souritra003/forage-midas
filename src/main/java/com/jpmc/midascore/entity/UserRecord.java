@@ -15,7 +15,7 @@ public class UserRecord {
     @Column(nullable = false)
     private float balance;
 
-    protected UserRecord() {
+    public UserRecord() {
     }
 
     public UserRecord(String name, float balance) {
@@ -42,5 +42,9 @@ public class UserRecord {
 
     public void setBalance(float balance) {
         this.balance = balance;
+    }
+
+    public void setUserId(Long userId) {
+        this.id = userId;
     }
 }
